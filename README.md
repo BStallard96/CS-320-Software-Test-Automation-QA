@@ -2,6 +2,10 @@
 
 This repository contains portfolio artifacts from CS-320. The included Contact Service files demonstrate my experience creating Java classes and JUnit tests based on specific software requirements. The Summary and Reflections Report discusses my testing approach, the techniques I used, and what I learned about software quality throughout the course.
 
+## Report
+
+[View the Summary and Reflection Report (PDF)](Summary%20and%20Reflection%20Report.pdf)
+
 ## Reflection
 
 I can help ensure that my code, program, or software is functional and secure by testing throughout the development process instead of waiting until the program is finished. In this project, I used JUnit tests to check both valid and invalid inputs. For example, I tested required field lengths, null values, duplicate IDs, and other restrictions from the customer requirements. Testing these situations helped confirm that the program behaved correctly even when it received unexpected input. I also learned that regularly testing smaller parts of a program makes it easier to find and fix problems before they affect other parts of the software.
